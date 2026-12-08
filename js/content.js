@@ -23,13 +23,13 @@ const CONTENT = {
   },
 
   /* ---------- Người tặng ---------- */
-  from: "Long",
+  from: "Htran",
 
   /* ---------- 01 · The Opening (trang bìa) ---------- */
   opening: {
-    greeting: "Một góc nhỏ, dành riêng cho Diễm Quỳnh.",
-    note: "Một ấn bản duy nhất, in đúng một bản.",
-    button: "Mở số đặc biệt"
+    greeting: "A little corner, for only you.",
+    note: "Limited edition: Only 1.",
+    button: "Special edition"
   },
 
   /* ---------- 02 · Her Little World ---------- */
@@ -38,7 +38,7 @@ const CONTENT = {
     alt: "Chân dung Diễm Quỳnh",
     focus: "50% 30%"                 // Điểm lấy nét khi ảnh bị cắt khung (ngang% dọc%)
   },
-  intro: "[TẠM] Người hay cười trước khi kể xong câu chuyện của chính mình. Hai mươi lăm năm, và vẫn là người đầu tiên nhớ sinh nhật của tất cả mọi người.",
+  intro: " Trần Diễm Quỳnh - người cười không ra tiếng.",
   littleThings: [
     "[TẠM] Luôn gọi đúng một món quen ở quán quen.",
     "[TẠM] Chụp ảnh hoàng hôn ở mọi nơi cô ấy đến.",
