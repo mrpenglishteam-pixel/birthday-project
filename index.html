@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Little Space For You</title>
+  <meta name="claude:search" content="An interactive birthday gift website styled like a one-copy independent magazine. Visitors open a cover, read a short portrait, browse a photo essay with a full-screen viewer, read wishes from friends, open a CSS envelope to read a letter, and end on a Happy Birthday page. Warm ivory, serif editorial typography, minimal motion.">
+  <meta name="description" content="Một góc nhỏ, dành riêng cho một người.">
+  <meta name="theme-color" content="#F6F3ED">
+  <meta name="robots" content="noindex">
+  <!-- Link preview (Messenger, Zalo, Facebook). After deploying, replace SITE_URL with the real address,
+       e.g. https://ten-ban.github.io/ten-repo/ (see README, "Ảnh xem trước khi gửi link"). -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="A Little Space For You">
+  <meta property="og:description" content="Một góc nhỏ, dành riêng cho Diễm Quỳnh.">
+  <meta property="og:image" content="SITE_URL/assets/images/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/cormorant-300-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-locked">
+  <a class="skip-link" href="#world">Bỏ qua trang bìa</a>
+
+  <!-- 01 · THE OPENING ------------------------------------------------ -->
+  <section class="cover" id="cover" aria-labelledby="cover-title">
+    <div class="grain" aria-hidden="true"></div>
+    <div class="folio cover__folio" lang="en">
+      <span data-issue>Issue No. —</span>
+      <span class="folio__muted" data-issue-date></span>
+    </div>
+    <h1 class="cover__title" id="cover-title" lang="en">
+      <span class="line"><span>A Little</span></span>
+      <span class="line"><span>Space</span></span>
+      <span class="line line--accent"><span>For You</span></span>
+    </h1>
+    <div class="cover__side">
+      <p class="cover__greeting" data-text="opening.greeting"></p>
+      <p class="cover__by"><span data-made-for></span><br><span data-text="opening.note"></span></p>
+      <button class="btn cover__btn" type="button" id="open-issue">
+        <span data-text="opening.button"></span><span class="btn__arrow" aria-hidden="true">→</span>
+      </button>
+    </div>
+    <div class="cover__foot label" lang="en">
+      <span>No. 01 — The Opening</span>
+      <span class="mark" aria-hidden="true">✳</span>
+    </div>
+  </section>
+
+  <!-- TOP BAR --------------------------------------------------------- -->
+  <header class="topbar" id="topbar" aria-hidden="true">
+    <span class="topbar__title" lang="en">A Little <em>Space</em></span>
+    <span class="topbar__count label" lang="en" data-chapter-count>No. 02 / 06</span>
+    <span class="topbar__progress" aria-hidden="true"><i id="progress"></i></span>
+  </header>
+
+  <main id="main">
+    <!-- 02 · HER LITTLE WORLD ------------------------------------------ -->
+    <section class="section world" id="world" data-chapter="02" aria-labelledby="world-title">
+      <div class="folio wrap" lang="en"><span>No. 02 — Her Little World</span><span class="folio__muted" data-issue>Issue No. —</span></div>
+      <div class="wrap world__grid">
+        <figure class="world__photo frame" data-reveal="image">
+          <img data-portrait alt="" width="1200" height="1500" fetchpriority="high">
+        </figure>
+        <h2 class="world__name" id="world-title" data-display-name data-reveal></h2>
+        <div class="world__meta" data-reveal>
+          <p class="label world__dob" data-dob></p>
+          <p class="world__intro" data-text="intro"></p>
+        </div>
+        <div class="world__facts" data-reveal>
+          <h3 class="world__facts-title" lang="en">Little things about her</h3>
+          <ol class="facts" data-little-things></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · MOMENTS WE KEEP ------------------------------------------- -->
+    <section class="section moments" id="moments" data-chapter="03" aria-labelledby="moments-title">
+      <div class="folio wrap" lang="en"><span>No. 03 — Moments We Keep</span><span class="folio__muted" data-photo-total></span></div>
+      <div class="wrap">
+        <h2 class="h1 moments__title" id="moments-title" lang="en" data-reveal>Moments <em>we keep</em></h2>
+      </div>
+      <div class="moments__chapters" data-moments></div>
+    </section>
+
+    <!-- 04 · WORDS FROM YOUR PEOPLE ------------------------------------ -->
+    <section class="section words" id="words" data-chapter="04" aria-labelledby="words-title">
+      <div class="folio wrap" lang="en"><span>No. 04 — Words From Your People</span><span class="folio__muted" data-issue>Issue No. —</span></div>
+      <div class="wrap words__head">
+        <h2 class="h1" id="words-title" lang="en" data-reveal>Words from <em>your people</em></h2>
+        <p class="words__intro" data-reveal data-words-intro></p>
+      </div>
+      <div class="wrap words__videos-wrap" data-videos-wrap>
+        <ul class="videos" data-videos aria-label="Video lời chúc"></ul>
+      </div>
+      <div class="wrap">
+        <ul class="wishes" data-wishes></ul>
+        <button class="tlink wishes__more" type="button" data-wishes-more hidden></button>
+      </div>
+    </section>
+
+    <!-- 05 · A LETTER FOR YOU ------------------------------------------ -->
+    <section class="section letter" id="letter" data-chapter="05" aria-labelledby="letter-title">
+      <div class="folio wrap" lang="en"><span>No. 05 — A Letter For You</span><span class="folio__muted" data-issue>Issue No. —</span></div>
+      <div class="letter__stage" data-letter-stage>
+        <p class="label letter__kicker" data-letter-kicker></p>
+        <h2 class="h1 letter__title" id="letter-title" lang="en">A letter <em>for you</em></h2>
+        <button class="envelope" type="button" id="envelope" aria-expanded="false" aria-controls="letter-paper">
+          <span class="visually-hidden">Mở lá thư</span>
+          <span class="envelope__back" aria-hidden="true"></span>
+          <span class="envelope__peek" aria-hidden="true"></span>
+          <span class="envelope__front" aria-hidden="true"></span>
+          <span class="envelope__flap" aria-hidden="true"></span>
+          <span class="envelope__seal" aria-hidden="true">✳</span>
+        </button>
+        <p class="letter__invite" data-text="letter.invitation"></p>
+        <button class="tlink tlink--light" type="button" data-open-letter>Mở thư</button>
+      </div>
+      <article class="paper" id="letter-paper" tabindex="-1" hidden aria-label="Lá thư">
+        <p class="paper__date label" data-letter-date></p>
+        <div class="paper__body" data-letter-body></div>
+        <p class="paper__signoff" data-text="letter.signOff"></p>
+        <p class="paper__signature" data-text="letter.signature"></p>
+      </article>
+    </section>
+
+    <!-- 06 · UNTIL NEXT YEAR ------------------------------------------- -->
+    <section class="section ending" id="ending" data-chapter="06" aria-labelledby="ending-title">
+      <div class="folio wrap" lang="en"><span>No. 06 — Until Next Year</span><span class="folio__muted" data-issue>Issue No. —</span></div>
+      <div class="wrap ending__grid">
+        <figure class="ending__photo frame" data-reveal="image">
+          <img data-ending-photo alt="" loading="lazy" width="1800" height="1200">
+        </figure>
+        <h2 class="ending__title" id="ending-title" lang="en" data-ending-title></h2>
+        <div class="ending__close" data-reveal>
+          <p class="ending__line" data-text="ending.closing"></p>
+          <button class="tlink" type="button" id="replay"><span data-text="ending.replay"></span> <span aria-hidden="true">↑</span></button>
+        </div>
+      </div>
+      <footer class="wrap colophon">
+        <p data-colophon></p>
+        <span class="mark" aria-hidden="true">✳</span>
+      </footer>
+      <div class="flakes" aria-hidden="true" data-flakes></div>
+    </section>
+  </main>
+
+  <!-- LIGHTBOX -------------------------------------------------------- -->
+  <dialog class="modal lightbox" id="lightbox" aria-label="Xem ảnh">
+    <div class="modal__bar">
+      <span class="label" lang="en"><span>Moments We Keep</span> · <span data-lb-count></span></span>
+      <button class="icon-btn" type="button" data-close aria-label="Đóng">×</button>
+    </div>
+    <div class="lightbox__stage" data-lb-stage>
+      <img class="lightbox__img" data-lb-img alt="">
+    </div>
+    <div class="lightbox__side">
+      <p class="label lightbox__fig" data-lb-fig></p>
+      <p class="lightbox__caption" data-lb-caption></p>
+      <p class="lightbox__story" data-lb-story></p>
+      <div class="lightbox__nav">
+        <button class="icon-btn" type="button" data-prev aria-label="Ảnh trước">←</button>
+        <button class="icon-btn" type="button" data-next aria-label="Ảnh sau">→</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- VIDEO MODAL ----------------------------------------------------- -->
+  <dialog class="modal video-modal" id="video-modal" aria-label="Video lời chúc">
+    <div class="modal__bar">
+      <span class="label" lang="en">Words From Your People · <span data-vm-count></span></span>
+      <button class="icon-btn" type="button" data-close aria-label="Đóng">×</button>
+    </div>
+    <div class="video-modal__player" data-vm-player></div>
+    <p class="video-modal__who" data-vm-name></p>
+  </dialog>
+
+  <noscript><p class="noscript">Website này cần bật JavaScript để hiển thị nội dung.</p></noscript>
+
+  <script src="js/content.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
