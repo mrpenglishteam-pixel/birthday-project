@@ -39,13 +39,13 @@ const CONTENT = {
     focus: "50% 30%"                 // Điểm lấy nét khi ảnh bị cắt khung (ngang% dọc%)
   },
   intro: " Trần Diễm Quỳnh - người cười không ra tiếng.",
-  littleThings: [
-    "[TẠM] Luôn gọi đúng một món quen ở quán quen.",
-    "[TẠM] Chụp ảnh hoàng hôn ở mọi nơi cô ấy đến.",
-    "[TẠM] Nói “5 phút nữa” nghĩa là 30 phút.",
-    "[TẠM] Có một playlist cho từng tâm trạng.",
-    "[TẠM] Nhớ ngày sinh của tất cả mọi người, trừ của mình.",
-    "[TẠM] Cười to nhất ở những đoạn không ai thấy buồn cười."
+  Nếu như mày là: [
+    "Một thể loại nhạc: nhạc Capcut giật giật.",
+    "Một thành phố: Seoul",
+    "Một mùa trong năm: Mùa hanh",
+    "Một món ăn: Chè bưởi",
+    "Một thể loại phim: Drama.",
+    "Một màu sắc: Baby pink."
   ],
 
   /* ---------- 03 · Moments We Keep ----------
@@ -61,9 +61,9 @@ const CONTENT = {
   moments: [
     {
       chapter: "Chương I · 2016",
-      line: "[TẠM] Những ngày đầu, khi chưa ai biết mình sẽ thân đến vậy.",
+      line: "10 năm trước...",
       photos: [
-        { src: "assets/images/moment-01.webp", thumb: "assets/images/moment-01-thumb.webp", caption: "[TẠM] Hà Nội, mùa đông 2016. Lần đầu tiên tụi mình đi chơi xa.", story: "[TẠM] Hôm đó trời mưa phùn cả ngày, hai đứa ngồi trong quán cà phê gần ba tiếng mà vẫn chưa hết chuyện." },
+        { src: "assets/images/moment-01.webp", thumb: "assets/images/moment-01-thumb.webp", caption: "[TẠM] Hà Nội, mùa đông 2016. Lần đầu tiên tụi mình đi chơi xa.", story: "[TẠM] ." },
         { src: "assets/images/moment-02.webp", thumb: "assets/images/moment-02-thumb.webp", caption: "[TẠM] Bức ảnh cô ấy ghét nhất, và tụi mình thích nhất." },
         { src: "assets/images/moment-03.webp", thumb: "assets/images/moment-03-thumb.webp", caption: "[TẠM] Sinh nhật 15 tuổi." },
         { src: "assets/images/moment-04.webp", thumb: "assets/images/moment-04-thumb.webp", caption: "[TẠM] Lớp 10A, giờ ra chơi." },
@@ -74,7 +74,7 @@ const CONTENT = {
     },
     {
       chapter: "Chương II · 2019",
-      line: "[TẠM] Những năm tháng đại học, ở hai thành phố khác nhau.",
+      line: "[TẠM] .",
       photos: [
         { src: "assets/images/moment-08.webp", thumb: "assets/images/moment-08-thumb.webp", caption: "[TẠM] Đà Lạt, tháng 12.", story: "[TẠM] Sáng hôm đó trời lạnh, Quỳnh quấn cả cái khăn của tớ mà vẫn kêu lạnh. Tớ bấm máy đúng lúc nó đang càu nhàu." },
         { src: "assets/images/moment-09.webp", thumb: "assets/images/moment-09-thumb.webp", caption: "[TẠM] Ký túc xá, phòng 302." },
@@ -87,7 +87,7 @@ const CONTENT = {
     },
     {
       chapter: "Chương III · 2022",
-      line: "[TẠM] Tốt nghiệp, đi làm, và vẫn tìm được thời gian cho nhau.",
+      line: "[TẠM] .",
       photos: [
         { src: "assets/images/moment-15.webp", thumb: "assets/images/moment-15-thumb.webp", caption: "[TẠM] Ngày tốt nghiệp.", story: "[TẠM] Cả hội đứng chờ hơn một tiếng chỉ để chụp đúng một tấm ảnh này." },
         { src: "assets/images/moment-16.webp", thumb: "assets/images/moment-16-thumb.webp", caption: "[TẠM] Ngày đầu đi làm." },
@@ -100,7 +100,7 @@ const CONTENT = {
     },
     {
       chapter: "Chương IV · Bây giờ",
-      line: "[TẠM] Hai mươi lăm tuổi, và vẫn là cô ấy.",
+      line: "[TẠM] .",
       photos: [
         { src: "assets/images/moment-22.webp", thumb: "assets/images/moment-22-thumb.webp", caption: "[TẠM] Năm nay.", story: "[TẠM] Một năm nhiều thay đổi, nhưng nụ cười này thì không." },
         { src: "assets/images/moment-23.webp", thumb: "assets/images/moment-23-thumb.webp", caption: "[TẠM] Chuyến đi Sapa." },
@@ -130,8 +130,8 @@ const CONTENT = {
        src:     "assets/videos/ten-file.mp4"   (file nhỏ hơn khoảng 20 MB)
        youtube: "mã video"  (phần sau watch?v= ; nên để chế độ Không công khai) */
   videos: [
-    { name: "[TẠM] Bố mẹ", duration: "0:48", poster: "assets/images/video-poster-01.webp", src: "", youtube: "" },
-    { name: "[TẠM] Hội bạn đại học", duration: "1:02", poster: "assets/images/video-poster-02.webp", src: "", youtube: "" }
+    { name: "[TẠM] ", duration: "0:48", poster: "assets/images/video-poster-01.webp", src: "", youtube: "" },
+    { name: "[TẠM] ", duration: "1:02", poster: "assets/images/video-poster-02.webp", src: "", youtube: "" }
   ],
 
   /* ---------- 05 · A Letter For You ----------
@@ -139,7 +139,7 @@ const CONTENT = {
      Viết "✳" làm một đoạn riêng để chèn dấu ngăn cách giữa các ý.
      [TẠM] Toàn bộ lá thư dưới đây là viết thử, hãy thay bằng lời của bạn. */
   letter: {
-    invitation: "Lá thư này là của tớ. Mở ra khi cậu sẵn sàng nhé.",
+    invitation: "A letter from us ❤️.",
     greeting: "Gửi Quỳnh",
     paragraphs: [
       "Hai mươi lăm tuổi rồi đấy. Tớ đã nghĩ rất lâu xem nên viết gì, rồi nhận ra điều tớ muốn nói nhất lại đơn giản nhất: cảm ơn cậu vì đã ở đây.",
@@ -148,8 +148,8 @@ const CONTENT = {
       "Năm nay, tớ mong cậu được đối xử dịu dàng như cách cậu vẫn đối xử với mọi người. Mong cậu bớt lo những chuyện không phải của mình, và dành nhiều thời gian hơn cho những thứ làm cậu vui.",
       "Còn tớ, tớ vẫn sẽ ở đây. Như mọi năm."
     ],
-    signOff: "Thương cậu,",
-    signature: "Long"
+    signOff: "From Master Chefs,",
+    signature: "Htran, Usagi, Nminh, Pango."
   },
 
   /* ---------- 06 · Until Next Year ---------- */
@@ -158,7 +158,7 @@ const CONTENT = {
     alt: "Ảnh kỷ niệm của hai đứa",
     focus: "50% 50%",
     headline: ["Happy", "Birthday!"],
-    closing: "Hẹn cậu ở số tiếp theo. Tớ vẫn sẽ ở đây.",
+    closing: "See ya in the next edition.",
     replay: "Đọc lại từ đầu"
   }
 };
