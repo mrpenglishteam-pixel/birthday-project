@@ -14,7 +14,7 @@ const CONTENT = {
   her: {
     fullName: "Trần Diễm Quỳnh",
     // Tên hiển thị lớn, mỗi phần tử là một dòng. Dòng thứ hai sẽ in nghiêng màu đất.
-    displayName: ["Diễm", "Quỳnh"],
+      displayName: ["Diễm", "Quỳnh"],
     shortName: "Quỳnh",
     birthday: "2001-12-16",          // Định dạng NĂM-THÁNG-NGÀY
     // Tuổi và "Issue No." được tự tính từ ngày sinh.
