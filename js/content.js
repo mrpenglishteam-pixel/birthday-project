@@ -39,7 +39,7 @@ const CONTENT = {
     focus: "50% 30%"                 // Điểm lấy nét khi ảnh bị cắt khung (ngang% dọc%)
   },
   intro: " Trần Diễm Quỳnh - người cười không ra tiếng.",
-  Nếu như mày là: [
+  littleThings: [
     "Một thể loại nhạc: nhạc Capcut giật giật.",
     "Một thành phố: Seoul",
     "Một mùa trong năm: Mùa hanh",
