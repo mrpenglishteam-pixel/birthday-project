@@ -130,8 +130,8 @@ const CONTENT = {
        src:     "assets/videos/ten-file.mp4"   (file nhỏ hơn khoảng 20 MB)
        youtube: "mã video"  (phần sau watch?v= ; nên để chế độ Không công khai) */
   videos: [
-    { name: "Recap", duration: "", poster: "assets/images/video-poster-01.webp", src: "", youtube: "" },
-    { name: "Lời chúc", duration: "", poster: "assets/images/video-poster-02.webp", src: "", youtube: "" }
+    { name: "Recap", duration: "4:38", poster: "assets/images/video-poster-01.webp", src: "assets/videos/hanh-trinh.mp4", youtube: "" },
+    { name: "Lời chúc", duration: "", poster: "assets/images/video-poster-02.webp", src: "", youtube: "fOboJRX4BVM" }
   ],
 
   /* ---------- 05 · A Letter For You ----------
