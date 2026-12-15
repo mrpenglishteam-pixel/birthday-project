@@ -60,8 +60,8 @@ const CONTENT = {
        C = một ảnh tràn rộng + câu chuyện (1 ảnh)  D = dải 3–4 ảnh nhỏ */
   moments: [
     {
-      chapter: "Chương I · 2016",
-      line: "10 năm trước...",
+      chapter: "",
+      line: "",
       photos: [
         { src: "assets/images/moment-01.webp", thumb: "assets/images/moment-01-thumb.webp", caption: "", story: "" },
         { src: "assets/images/moment-02.webp", thumb: "assets/images/moment-02-thumb.webp", caption: "" },
@@ -73,8 +73,8 @@ const CONTENT = {
       ]
     },
     {
-      chapter: "Chương II · 2019",
-      line: "[TẠM] .",
+      chapter: "",
+      line: "",
       photos: [
         { src: "assets/images/moment-08.webp", thumb: "assets/images/moment-08-thumb.webp", caption: "", story: "" },
         { src: "assets/images/moment-09.webp", thumb: "assets/images/moment-09-thumb.webp", caption: "" },
@@ -86,8 +86,8 @@ const CONTENT = {
       ]
     },
     {
-      chapter: "Chương III · 2022",
-      line: "[TẠM] .",
+      chapter: "",
+      line: "",
       photos: [
         { src: "assets/images/moment-15.webp", thumb: "assets/images/moment-15-thumb.webp", caption: "", story: "" },
         { src: "assets/images/moment-16.webp", thumb: "assets/images/moment-16-thumb.webp", caption: "" },
@@ -99,8 +99,8 @@ const CONTENT = {
       ]
     },
     {
-      chapter: "Chương IV · Bây giờ",
-      line: "[TẠM] .",
+      chapter: "",
+      line: "",
       photos: [
         { src: "assets/images/moment-22.webp", thumb: "assets/images/moment-22-thumb.webp", caption: "", story: "" },
         { src: "assets/images/moment-23.webp", thumb: "assets/images/moment-23-thumb.webp", caption: "" },
