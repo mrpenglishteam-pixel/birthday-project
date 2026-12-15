@@ -263,7 +263,7 @@ p { text-wrap: pretty; }
 .world__grid { display: grid; grid-template-columns: 1fr; }
 .world__photo { aspect-ratio: 4 / 5; margin-right: calc(var(--margin) * -1); }
 .world__name {
-  position: relative; z-index: 2; margin-top: -0.62em;
+  position: relative; z-index: 2; margin-top: .2em;
   font-family: var(--serif); font-weight: 300; font-size: var(--t-name);
   line-height: .88; letter-spacing: -.025em;
 }

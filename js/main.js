@@ -119,12 +119,14 @@
     const photos = chapter.photos.slice();
     let step = 0;
     while (photos.length) {
-      let type = (chapter.layout && chapter.layout[step]) || AUTO[(step + ci) % AUTO.length];
-      const need = type === "D" ? 3 : SIZES[type];
+      const token = String((chapter.layout && chapter.layout[step]) || AUTO[(step + ci) % AUTO.length]).toUpperCase();
+      let type = token.charAt(0);
+      const fixedCount = type === "D" && /^D[34]$/.test(token) ? Number(token.charAt(1)) : 0;
+      const need = type === "D" ? (fixedCount || 3) : SIZES[type];
       if (photos.length < need || (type !== "D" && photos.length - need === 1 && photos.length > 2 && step > 0 && !chapter.layout)) {
         type = photos.length < need ? fallbackType(photos.length) : type;
       }
-      const group = photos.splice(0, takeCount(type, photos.length));
+      const group = photos.splice(0, fixedCount && photos.length >= fixedCount ? fixedCount : takeCount(type, photos.length));
       const blk = el("div", { class: `blk blk--${type}${type === "A" && blockCounter % 2 ? " is-flip" : ""}` });
       if (type === "A") {
         add(blk, figure(group[0], "ph--r32"), group[1] && figure(group[1], "ph--r34"));

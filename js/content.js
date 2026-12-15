@@ -36,7 +36,7 @@ const CONTENT = {
   portrait: {
     src: "assets/images/portrait.webp",
     alt: "Chân dung Diễm Quỳnh",
-    focus: "50% 30%"                 // Điểm lấy nét khi ảnh bị cắt khung (ngang% dọc%)
+    focus: "50% 22%"                 // Điểm lấy nét khi ảnh bị cắt khung (ngang% dọc%)
   },
   intro: " Trần Diễm Quỳnh - người cười không ra tiếng.",
   littleThings: [
@@ -57,59 +57,64 @@ const CONTENT = {
        focus   (không bắt buộc) điểm giữ lại khi ảnh bị cắt khung, ví dụ "50% 20%"
      Bố cục tự động sắp xếp. Muốn tự chọn thì thêm  layout: ["A","D","B","C"]
        A = ảnh ngang lớn + ảnh dọc nhỏ (2 ảnh)    B = hai ảnh dọc so le (2 ảnh)
-       C = một ảnh tràn rộng + câu chuyện (1 ảnh)  D = dải 3–4 ảnh nhỏ */
+       C = một ảnh tràn rộng + câu chuyện (1 ảnh)  D = dải 3–4 ảnh nhỏ (D3 / D4 để chọn số ảnh)
+     Gợi ý: A và C hợp với ảnh ngang, B và D hợp với ảnh dọc. */
   moments: [
     {
       chapter: "",
       line: "",
+      layout: ["C", "D4", "B"],
       photos: [
-        { src: "assets/images/moment-01.webp", thumb: "assets/images/moment-01-thumb.webp", caption: "", story: "" },
-        { src: "assets/images/moment-02.webp", thumb: "assets/images/moment-02-thumb.webp", caption: "" },
-        { src: "assets/images/moment-03.webp", thumb: "assets/images/moment-03-thumb.webp", caption: "" },
-        { src: "assets/images/moment-04.webp", thumb: "assets/images/moment-04-thumb.webp", caption: "" },
-        { src: "assets/images/moment-05.webp", thumb: "assets/images/moment-05-thumb.webp", caption: "" },
-        { src: "assets/images/moment-06.webp", thumb: "assets/images/moment-06-thumb.webp", caption: "" },
-        { src: "assets/images/moment-07.webp", thumb: "assets/images/moment-07-thumb.webp", caption: "" }
+        { src: "assets/images/moment-01.webp", thumb: "assets/images/moment-01-thumb.webp", focus: "50% 40%", caption: "", story: "" },
+        { src: "assets/images/moment-02.webp", thumb: "assets/images/moment-02-thumb.webp", focus: "50% 30%", caption: "" },
+        { src: "assets/images/moment-03.webp", thumb: "assets/images/moment-03-thumb.webp", focus: "50% 30%", caption: "" },
+        { src: "assets/images/moment-04.webp", thumb: "assets/images/moment-04-thumb.webp", focus: "50% 25%", caption: "" },
+        { src: "assets/images/moment-05.webp", thumb: "assets/images/moment-05-thumb.webp", focus: "50% 30%", caption: "" },
+        { src: "assets/images/moment-06.webp", thumb: "assets/images/moment-06-thumb.webp", focus: "50% 30%", caption: "" },
+        { src: "assets/images/moment-07.webp", thumb: "assets/images/moment-07-thumb.webp", focus: "50% 50%", caption: "" }
       ]
     },
     {
       chapter: "",
       line: "",
+      layout: ["B", "D4", "C"],
       photos: [
-        { src: "assets/images/moment-08.webp", thumb: "assets/images/moment-08-thumb.webp", caption: "", story: "" },
-        { src: "assets/images/moment-09.webp", thumb: "assets/images/moment-09-thumb.webp", caption: "" },
-        { src: "assets/images/moment-10.webp", thumb: "assets/images/moment-10-thumb.webp", caption: "" },
-        { src: "assets/images/moment-11.webp", thumb: "assets/images/moment-11-thumb.webp", caption: "" },
-        { src: "assets/images/moment-12.webp", thumb: "assets/images/moment-12-thumb.webp", caption: "" },
-        { src: "assets/images/moment-13.webp", thumb: "assets/images/moment-13-thumb.webp", caption: "" },
-        { src: "assets/images/moment-14.webp", thumb: "assets/images/moment-14-thumb.webp", caption: "" }
+        { src: "assets/images/moment-08.webp", thumb: "assets/images/moment-08-thumb.webp", focus: "50% 35%", caption: "", story: "" },
+        { src: "assets/images/moment-09.webp", thumb: "assets/images/moment-09-thumb.webp", focus: "50% 40%", caption: "" },
+        { src: "assets/images/moment-10.webp", thumb: "assets/images/moment-10-thumb.webp", focus: "50% 75%", caption: "" },
+        { src: "assets/images/moment-11.webp", thumb: "assets/images/moment-11-thumb.webp", focus: "50% 50%", caption: "" },
+        { src: "assets/images/moment-12.webp", thumb: "assets/images/moment-12-thumb.webp", focus: "50% 35%", caption: "" },
+        { src: "assets/images/moment-13.webp", thumb: "assets/images/moment-13-thumb.webp", focus: "50% 40%", caption: "" },
+        { src: "assets/images/moment-14.webp", thumb: "assets/images/moment-14-thumb.webp", focus: "50% 45%", caption: "" }
       ]
     },
     {
       chapter: "",
       line: "",
+      layout: ["B", "C", "A", "B"],
       photos: [
-        { src: "assets/images/moment-15.webp", thumb: "assets/images/moment-15-thumb.webp", caption: "", story: "" },
-        { src: "assets/images/moment-16.webp", thumb: "assets/images/moment-16-thumb.webp", caption: "" },
-        { src: "assets/images/moment-17.webp", thumb: "assets/images/moment-17-thumb.webp", caption: "" },
-        { src: "assets/images/moment-18.webp", thumb: "assets/images/moment-18-thumb.webp", caption: "" },
-        { src: "assets/images/moment-19.webp", thumb: "assets/images/moment-19-thumb.webp", caption: "" },
-        { src: "assets/images/moment-20.webp", thumb: "assets/images/moment-20-thumb.webp", caption: "" },
-        { src: "assets/images/moment-21.webp", thumb: "assets/images/moment-21-thumb.webp", caption: "" }
+        { src: "assets/images/moment-15.webp", thumb: "assets/images/moment-15-thumb.webp", focus: "50% 50%", caption: "", story: "" },
+        { src: "assets/images/moment-16.webp", thumb: "assets/images/moment-16-thumb.webp", focus: "50% 25%", caption: "" },
+        { src: "assets/images/moment-17.webp", thumb: "assets/images/moment-17-thumb.webp", focus: "50% 40%", caption: "" },
+        { src: "assets/images/moment-18.webp", thumb: "assets/images/moment-18-thumb.webp", focus: "50% 50%", caption: "" },
+        { src: "assets/images/moment-19.webp", thumb: "assets/images/moment-19-thumb.webp", focus: "50% 30%", caption: "" },
+        { src: "assets/images/moment-20.webp", thumb: "assets/images/moment-20-thumb.webp", focus: "50% 55%", caption: "" },
+        { src: "assets/images/moment-21.webp", thumb: "assets/images/moment-21-thumb.webp", focus: "50% 40%", caption: "" }
       ]
     },
     {
       chapter: "",
       line: "",
+      layout: ["C", "A", "B", "D3"],
       photos: [
-        { src: "assets/images/moment-22.webp", thumb: "assets/images/moment-22-thumb.webp", caption: "", story: "" },
-        { src: "assets/images/moment-23.webp", thumb: "assets/images/moment-23-thumb.webp", caption: "" },
-        { src: "assets/images/moment-24.webp", thumb: "assets/images/moment-24-thumb.webp", caption: "" },
-        { src: "assets/images/moment-25.webp", thumb: "assets/images/moment-25-thumb.webp", caption: "" },
-        { src: "assets/images/moment-26.webp", thumb: "assets/images/moment-26-thumb.webp", caption: "" },
-        { src: "assets/images/moment-27.webp", thumb: "assets/images/moment-27-thumb.webp", caption: "" },
-        { src: "assets/images/moment-28.webp", thumb: "assets/images/moment-28-thumb.webp", caption: "" },
-        { src: "assets/images/moment-29.webp", thumb: "assets/images/moment-29-thumb.webp", caption: "", story: "" }
+        { src: "assets/images/moment-22.webp", thumb: "assets/images/moment-22-thumb.webp", focus: "50% 50%", caption: "", story: "" },
+        { src: "assets/images/moment-23.webp", thumb: "assets/images/moment-23-thumb.webp", focus: "50% 50%", caption: "" },
+        { src: "assets/images/moment-24.webp", thumb: "assets/images/moment-24-thumb.webp", focus: "50% 60%", caption: "" },
+        { src: "assets/images/moment-25.webp", thumb: "assets/images/moment-25-thumb.webp", focus: "50% 40%", caption: "" },
+        { src: "assets/images/moment-26.webp", thumb: "assets/images/moment-26-thumb.webp", focus: "50% 45%", caption: "" },
+        { src: "assets/images/moment-27.webp", thumb: "assets/images/moment-27-thumb.webp", focus: "50% 30%", caption: "" },
+        { src: "assets/images/moment-28.webp", thumb: "assets/images/moment-28-thumb.webp", focus: "50% 40%", caption: "" },
+        { src: "assets/images/moment-29.webp", thumb: "assets/images/moment-29-thumb.webp", focus: "50% 20%", caption: "", story: "" }
       ]
     }
   ],
@@ -151,7 +156,7 @@ const CONTENT = {
   ending: {
     photo: "assets/images/ending.webp",
     alt: "Ảnh kỷ niệm của hai đứa",
-    focus: "50% 50%",
+    focus: "50% 30%",
     headline: ["Happy", "Birthday!"],
     closing: "See ya in the next edition.",
     replay: "Đọc lại từ đầu"
